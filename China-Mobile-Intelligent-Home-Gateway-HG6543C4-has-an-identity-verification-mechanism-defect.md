@@ -1,4 +1,4 @@
-Command Execution Vulnerability in China Mobile Intelligent Home Gateway HG6543C4
+China Mobile Intelligent Home Gateway HG6543C4 has an identity verification mechanism defect
 Device default information:
 Equipment model: HG6543C4
 Default wireless network name: CMCC-hXtx
@@ -29,7 +29,7 @@ Resources to http://192.168.1.1/html/firewall.html For example, this resource is
 
 
 
-中国移动智能家庭网关HG6543C4存在命令执行漏洞
+中国移动智能家庭网关HG6543C4存在身份校验机制缺陷
 设备默认信息:
 设备型号:HG6543C4
 默认无线网络名称:CMCC-hXtx
